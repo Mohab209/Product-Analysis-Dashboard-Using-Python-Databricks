@@ -1,7 +1,7 @@
 # 📊 Product Analysis Dashboard (Python + Databricks + Streamlit)
 
 An end-to-end Product Analytics Dashboard built using Python, Databricks, and Streamlit.  
-The project focuses on real-time data extraction, and interactive visualization with automated refresh and cloud deployment.
+The project focuses on live data extraction and interactive visualization with automated refresh and cloud deployment.
 
 ---
 
@@ -20,7 +20,7 @@ This project demonstrates a complete analytics pipeline from data source to depl
 - Building an interactive dashboard using Streamlit  
 - Deploying the application on Streamlit Cloud  
 - Securing credentials using Streamlit Secrets  
-- Automating data refresh for real-time insights  
+- Automating data refresh for fresh insights  
 - Customizing Streamlit UI (layout, colors, and design)
 
 ---
@@ -44,7 +44,7 @@ Databricks SQL Warehouse → Data Extraction → Pandas DataFrame → Streamlit 
 
 ## 🎨 Features
 
-- Real-time data updates  
+- Data cached and refreshed every 24 hours  
 - Interactive visual analytics  
 - Clean and customizable UI  
 - Secure credential management  
@@ -57,7 +57,19 @@ Databricks SQL Warehouse → Data Extraction → Pandas DataFrame → Streamlit 
 
 - Connecting Python with Databricks SQL Warehouse  
 - Building end-to-end analytics dashboards  
-- Working with real-time data pipelines  
+- Working with warehouse data pipelines  
 - Secure secrets management in Streamlit  
 - Deploying production-ready apps  
-- Streamlit UI/UX customization  
+- Streamlit UI/UX customization
+
+---
+
+## ⚙️ Run locally
+
+The app reads the table `products.gold.gold_products` from your Databricks SQL Warehouse.
+
+```bash
+pip install -r requirements.txt
+cp .streamlit/secrets.toml.example .streamlit/secrets.toml   # then fill in your values
+streamlit run app.py
+```
