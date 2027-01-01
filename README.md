@@ -1,5 +1,7 @@
 # 📊 Product Analysis Dashboard (Python + Databricks + Streamlit)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![Databricks](https://img.shields.io/badge/Databricks-555555?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square)
+
 An end-to-end Product Analytics Dashboard built using Python, Databricks, and Streamlit.  
 The project focuses on live data extraction and interactive visualization with automated refresh and cloud deployment.
 
@@ -70,6 +72,12 @@ The app reads the table `products.gold.gold_products` from your Databricks SQL W
 
 ```bash
 pip install -r requirements.txt
-cp .streamlit/secrets.toml.example .streamlit/secrets.toml   # then fill in your values
+# add DATABRICKS_HOST, DATABRICKS_HTTP_PATH and DATABRICKS_TOKEN to .streamlit/secrets.toml (never commit it)
 streamlit run app.py
 ```
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
